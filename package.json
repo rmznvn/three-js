@@ -5,12 +5,17 @@
   "scripts": {
     "dev": "vite",
     "build": "vite build",
-    "check": "node scripts/check-links.mjs"
+    "check": "node scripts/check-links.mjs",
+    "typecheck": "tsc --noEmit --strict examples/vector.ts"
   },
   "dependencies": {
-    "three": "0.180.0"
+    "three": "0.180.0",
+    "cannon-es": "0.20.0",
+    "marked": "^15.0.7",
+    "katex": "^0.16.21"
   },
   "devDependencies": {
-    "vite": "^6.3.5"
+    "vite": "^6.3.5",
+    "typescript": "^5.8.3"
   }
 }

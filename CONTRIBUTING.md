@@ -17,3 +17,8 @@ Use Node.js 20+ and npm. Run `npm install`, `npm run dev`, and choose a solution
 
 ## Publishing
 The scheduled assistant publishes new sets using the current branch head, one logical commit per daily set, and validates links and numbering. It must not force-push, overwrite user edits, or silently skip a failed publish. If an earlier build cannot be verified, report that clearly. Record backfill separately in the archive.
+
+## Expanded indexes and website
+- Update TOPICS.md and handbook/FORMULAS.md with new topics/formulas; append newly published entries to PROGRESS.md without changing existing checkmarks.
+- The local docs interface discovers Markdown pages and diagrams automatically at build time. New exercise levels should use the existing names; new exercises may include optional TypeScript extensions in examples/.
+- Keep the existing /docs.html, /lab.html and /index.html entry points working; run npm run check, npm run typecheck and npm run build where possible. Never claim an untested reference implementation was browser-verified.

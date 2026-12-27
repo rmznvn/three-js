@@ -10,6 +10,15 @@ An original practice library for Natalia, organized alongside Three.js Journey. 
 - [Archive status](ARCHIVE.md) — verified imports, labeled reconstructions and pending historical sets.
 - [How to use this repository](CONTRIBUTING.md) — local setup, content conventions and publishing checks.
 
+## Explore the library
+
+- [Topic and difficulty index](TOPICS.md)
+- [Formula cheat sheet](handbook/FORMULAS.md)
+- [Personal progress checklist](PROGRESS.md)
+- [Optional TypeScript extensions](examples/README.md)
+
+After starting Vite, open **/docs.html** for the searchable documentation website and completion tracker, **/lab.html** for interactive formula experiments, or **/** for the Three.js solution viewer. Completion stored by the website is local to your browser. GitHub Pages deployment can serve the same static build.
+
 ## Run the practice solutions locally
 
 ```bash

@@ -9,25 +9,25 @@ Natalia reported completing lessons 1–26 of [Three.js Journey](https://threejs
 | 1 | Introduction | Pending archive / future practice |
 | 2 | WebGL and Three.js | Pending archive / future practice |
 | 3 | First Three.js Project | [Day 001](practice/day-001/README.md) |
-| 4 | Transform objects | [Day 001](practice/day-001/README.md) |
-| 5 | Animations | [Day 001](practice/day-001/README.md) |
-| 6 | Cameras | [Day 001](practice/day-001/README.md) |
+| 4 | Transform objects | [Day 002](practice/day-002/README.md), [Day 003](practice/day-003/README.md), [Day 010](practice/day-010/README.md) |
+| 5 | Animations | [Day 004](practice/day-004/README.md), [Day 011](practice/day-011/README.md), [Day 012](practice/day-012/README.md) |
+| 6 | Cameras | [Day 002](practice/day-002/README.md), [Day 011](practice/day-011/README.md) |
 | 7 | Fullscreen and resizing | [Day 001](practice/day-001/README.md) |
-| 8 | Geometries | [Day 001](practice/day-001/README.md) |
+| 8 | Geometries | [Day 005](practice/day-005/README.md), [Day 007](practice/day-007/README.md) |
 | 9 | Debug UI | Pending archive / future practice |
 | 10 | Textures | Pending archive / future practice |
-| 11 | Materials | Pending archive / future practice |
+| 11 | Materials | [Day 013](practice/day-013/README.md) |
 | 12 | 3D Text | Pending archive / future practice |
 | 13 | Go live | Pending archive / future practice |
 | 14 | Lights | Pending archive / future practice |
 | 15 | Shadows | Pending archive / future practice |
 | 16 | Haunted House | Pending archive / future practice |
-| 17 | Particles | [Day 001](practice/day-001/README.md) |
+| 17 | Particles | [Day 006](practice/day-006/README.md), [Day 012](practice/day-012/README.md) |
 | 18 | Galaxy Generator | [Day 001](practice/day-001/README.md) |
-| 19 | Scroll-based animation | Pending archive / future practice |
-| 20 | Physics | Pending archive / future practice |
+| 19 | Scroll-based animation | [Day 010](practice/day-010/README.md) |
+| 20 | Physics | [Day 014](practice/day-014/README.md), [Day 015](practice/day-015/README.md) |
 | 21 | Imported models | Pending archive / future practice |
-| 22 | Raycaster and Mouse Events | Pending archive / future practice |
+| 22 | Raycaster and Mouse Events | [Day 013](practice/day-013/README.md) |
 | 23 | Custom models with Blender | Pending archive / future practice |
 | 24 | Environment map | Pending archive / future practice |
 | 25 | Realistic render | Pending archive / future practice |

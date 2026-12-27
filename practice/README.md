@@ -1,9 +1,23 @@
 # Daily practice catalog
 
-[Home](../README.md) · [Handbook](../handbook/README.md) · [Course map](../COURSE-MAP.md) · [Archive](../ARCHIVE.md)
+[Home](../README.md) · [Handbook](../handbook/README.md) · [Course map](../COURSE-MAP.md) · [Archive](../ARCHIVE.md) · [Topic index](../TOPICS.md)
 
 | Day | Exercises | Focus | Publication |
 |---|---|---|---|
-| [001](day-001/README.md) | 001–005 | Trigonometry, orbital motion, waves and particles | Reconstructed |
+| [001](day-001/README.md) | 001–005 | Trigonometry and motion | Reconstructed |
+| [002](day-002/README.md) | 006–010 | Vectors and interpolation | Reconstructed |
+| [003](day-003/README.md) | 011–015 | Coordinate systems and hierarchies | Reconstructed |
+| [004](day-004/README.md) | 016–020 | Advanced animation mathematics | Reconstructed |
+| [005](day-005/README.md) | 021–025 | Procedural geometry | Reconstructed |
+| [006](day-006/README.md) | 026–030 | Particles and distributions | Reconstructed |
+| [007](day-007/README.md) | 031–035 | Procedural geometry laboratory | Reconstructed |
+| [008](day-008/README.md) | 036–040 | Historical titles not recovered | Pending recovery |
+| [009](day-009/README.md) | 041–045 | Historical titles not recovered | Pending recovery |
+| [010](day-010/README.md) | 046–050 | Quaternions and orientation | Reconstructed |
+| [011](day-011/README.md) | 051–055 | Curves and paths | Reconstructed |
+| [012](day-012/README.md) | 056–060 | Spatial patterns | Reconstructed |
+| [013](day-013/README.md) | 061–065 | Raycasting and interaction | Reconstructed |
+| [014](day-014/README.md) | 066–070 | Collision detection | Reconstructed |
+| [015](day-015/README.md) | 071–075 | Advanced Physics — forces, impulses and springs | Reconstructed |
 
-Each exercise has requirements, hints, mathematical reasoning, source code and a bonus. Daily sets link back to relevant theory. More historical sets and new daily sets will be added here.
+65 reference exercises are published; the original titles for ten IDs remain unavailable. Study progress is not inferred from publication.

@@ -2,30 +2,26 @@
 
 [Home](README.md) · [Practice](practice/README.md)
 
-Historical chat sets are distinct from new scheduled sets. Publishing begins with Day 1, using the verified exercise topics from the original conversation and newly written explanations and source code where the original wording was unavailable.
+Published material includes 65 exercises based on recovered titles/topics and 17 theory chapters with original diagrams and newly written solutions/explanations. The historical chat is not a fully recoverable transcript; reconstructions are explicitly labeled.
 
 | Day | Exercise IDs | Status |
 |---|---|---|
-| [001](practice/day-001/README.md) | 001–005 | Reconstructed from confirmed historical topics |
-| 002 | 006–010 | Pending historical recovery |
-| 003 | 011–015 | Pending historical recovery |
-| 004 | 016–020 | Pending historical recovery |
-| 005 | 021–025 | Pending historical recovery |
-| 006 | 026–030 | Pending historical recovery |
-| 007 | 031–035 | Pending historical recovery |
-| 008 | 036–040 | Pending historical recovery |
-| 009 | 041–045 | Pending historical recovery |
-| 010 | 046–050 | Pending historical recovery |
-| 011 | 051–055 | Pending historical recovery |
-| 012 | 056–060 | Pending historical recovery |
-| 013 | 061–065 | Pending historical recovery |
-| 014 | 066–070 | Pending historical recovery |
-| 015 | 071–075 | Pending historical recovery |
+| [001](practice/day-001/README.md) | 001–005 | Reconstructed from recovered topics |
+| [002](practice/day-002/README.md) | 006–010 | Reconstructed from recovered topics |
+| [003](practice/day-003/README.md) | 011–015 | Reconstructed from recovered topics |
+| [004](practice/day-004/README.md) | 016–020 | Reconstructed from recovered topics |
+| [005](practice/day-005/README.md) | 021–025 | Reconstructed from recovered topics |
+| [006](practice/day-006/README.md) | 026–030 | Reconstructed from recovered topics |
+| [007](practice/day-007/README.md) | 031–035 | Reconstructed from recovered topics |
+| [008](practice/day-008/README.md) | 036–040 | Pending original titles and requirements |
+| [009](practice/day-009/README.md) | 041–045 | Pending original titles and requirements |
+| [010](practice/day-010/README.md) | 046–050 | Reconstructed from recovered topics |
+| [011](practice/day-011/README.md) | 051–055 | Reconstructed from recovered topics |
+| [012](practice/day-012/README.md) | 056–060 | Reconstructed from recovered topics |
+| [013](practice/day-013/README.md) | 061–065 | Reconstructed from recovered topics |
+| [014](practice/day-014/README.md) | 066–070 | Reconstructed from recovered topics |
+| [015](practice/day-015/README.md) | 071–075 | Reconstructed from recovered topics |
 
-## Status meanings
-- **Imported**: original assistant-authored material recovered.
-- **Reconstructed**: a new version based on confirmed historical topic(s); not a verbatim archive.
-- **Pending historical recovery**: not yet published.
-- **New**: published alongside its new daily chat set.
+**Missing:** exercise IDs 036–045. No title or solution has been fabricated for those records. If the original chat text is supplied, replace the pending entries with verified archival content. Today's Day 015 (071–075) is included.
 
-The chat archive reported 15 practice days (75 exercise IDs) by December 27, 2026. Individual titles for some older sets were not recovered. No completion status is inferred from assignment.
+**Imported** means original response recovered; **Reconstructed** means newly authored from confirmed history; **New** means published alongside its new daily chat set.

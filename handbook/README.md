@@ -1,29 +1,25 @@
 # Three.js Theory & Mathematics Handbook
 
-[Home](../README.md) · [Practice](../practice/README.md) · [Course map](../COURSE-MAP.md)
+[Home](../README.md) · [Practice](../practice/README.md) · [Formula cheat sheet](FORMULAS.md)
 
-## Published chapters
 | Chapter | Topic | Level | Related practice |
 |---|---|---|---|
-| [01](01-trigonometry/README.md) | Trigonometry and circular motion | Beginner → Intermediate | [001–005](../practice/day-001/README.md) |
+| [01](01-trigonometry/README.md) | Trigonometry and circular motion | Beginner → Intermediate | [Day 001](../practice/day-001/README.md) |
+| [02](02-vectors/README.md) | Vectors, distances and directions | Beginner | [Day 002](../practice/day-002/README.md) |
+| [03](03-interpolation/README.md) | Interpolation and smooth movement | Beginner+ | [Day 002](../practice/day-002/README.md) |
+| [04](04-coordinate-systems/README.md) | Coordinate systems and transformations | Intermediate | [Day 003](../practice/day-003/README.md) |
+| [05](05-animation-math/README.md) | Advanced animation mathematics | Intermediate | [Day 004](../practice/day-004/README.md) |
+| [06](06-geometry/README.md) | Geometry and procedural mathematics | Intermediate | [Day 005](../practice/day-005/README.md), [Day 007](../practice/day-007/README.md) |
+| [07](07-particles/README.md) | Particle systems and spatial distributions | Intermediate | [Day 006](../practice/day-006/README.md) |
+| [08](08-motion/README.md) | Velocity, acceleration and motion simulation | Intermediate | [Day 006](../practice/day-006/README.md), [Day 008](../practice/day-008/README.md) |
+| [09](09-vector-products/README.md) | Dot products, cross products, normals and reflections | Intermediate | [Day 008](../practice/day-008/README.md), [Day 009](../practice/day-009/README.md) |
+| [10](10-transform-hierarchies/README.md) | Coordinate systems and transformation hierarchies | Intermediate | [Day 003](../practice/day-003/README.md), [Day 009](../practice/day-009/README.md) |
+| [11](11-quaternions/README.md) | Euler angles, quaternions and orientation | Intermediate | [Day 010](../practice/day-010/README.md) |
+| [12](12-curves/README.md) | Curves, splines and path-following mathematics | Intermediate | [Day 011](../practice/day-011/README.md) |
+| [13](13-spatial-patterns/README.md) | Spatial grids and procedural patterns | Intermediate | [Day 012](../practice/day-012/README.md) |
+| [14](14-raycasting/README.md) | Raycasting, projection and spatial intersections | Intermediate | [Day 013](../practice/day-013/README.md) |
+| [15](15-collision/README.md) | Bounding volumes, collision detection and spatial constraints | Intermediate | [Day 014](../practice/day-014/README.md) |
+| [16](16-forces-impulses/README.md) | Forces, impulses, torque and rotational dynamics | Advanced | [Day 015](../practice/day-015/README.md) |
+| [17](17-springs-damping/README.md) | Springs, oscillations and damping | Advanced | [Day 015](../practice/day-015/README.md) |
 
-## Historical chapter recovery queue
-These topics appeared in previous handbook indices. They are a roadmap, not links to published chapters.
-
-| ID | Topic |
-|---|---|
-| 02 | Vectors, distances and directions |
-| 03 | Interpolation and smooth movement |
-| 04–05 | Titles not yet verified |
-| 06 | Geometry and procedural mathematics |
-| 07 | Particle systems and spatial distributions |
-| 08 | Velocity, acceleration and motion simulation |
-| 09 | Dot products, cross products, normals and reflections |
-| 10 | Coordinate systems and transformation hierarchies |
-| 11 | Euler angles, quaternions and orientation |
-| 12 | Curves, splines and path-following |
-| 13 | Spatial grids and procedural patterns |
-| 14 | Raycasting, projection and spatial intersections |
-| 15 | Bounding volumes, collision detection and spatial constraints |
-
-New chapters will appear in the published table with stable links.
+All seventeen chapter topics have been recovered; chapters are labeled reconstructions where the original wording/visuals were unavailable.
