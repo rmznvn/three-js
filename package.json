@@ -6,7 +6,7 @@
     "dev": "vite",
     "build": "vite build",
     "check": "node scripts/check-links.mjs",
-    "typecheck": "tsc --noEmit --strict examples/vector.ts"
+    "typecheck": "tsc --noEmit --strict --target ES2022 examples/vector.ts"
   },
   "dependencies": {
     "three": "0.180.0",
