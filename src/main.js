@@ -29,6 +29,7 @@ scene.add(new THREE.AmbientLight(0xffffff,1.2));
 const light=new THREE.DirectionalLight(0xffffff,2.6); light.position.set(4,7,5); scene.add(light);
 function resize(){const w=Math.max(1,stage.clientWidth),h=Math.max(1,stage.clientHeight);camera.aspect=w/h;camera.updateProjectionMatrix();renderer.setSize(w,h);}
 new ResizeObserver(resize).observe(stage);resize();
+async function startViewer() {
 try {
   const {default:build}=await modules[path]();
   const update=await build({THREE,scene,camera,renderer,controls});
@@ -36,3 +37,6 @@ try {
   const start=performance.now();let last=start;
   renderer.setAnimationLoop(()=>{const now=performance.now();update?.((now-start)/1000,(now-last)/1000);last=now;controls.update();renderer.render(scene,camera);});
 } catch (error) { status.textContent=error.message; console.error(error); }
+
+}
+startViewer();
