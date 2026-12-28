@@ -26,7 +26,7 @@ Natalia reported completing lessons 1–26 of [Three.js Journey](https://threejs
 | 18 | Galaxy Generator | [Day 001](practice/day-001/README.md) |
 | 19 | Scroll-based animation | [Day 010](practice/day-010/README.md) |
 | 20 | Physics | [Day 014](practice/day-014/README.md), [Day 015](practice/day-015/README.md) |
-| 21 | Imported models | Pending archive / future practice |
+| 21 | Imported models | [Chapter 18](handbook/18-model-normalization/README.md), [Day 016](practice/day-016/README.md) |
 | 22 | Raycaster and Mouse Events | [Day 013](practice/day-013/README.md) |
 | 23 | Custom models with Blender | Pending archive / future practice |
 | 24 | Environment map | Pending archive / future practice |

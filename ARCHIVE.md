@@ -2,7 +2,7 @@
 
 [Home](README.md) · [Practice](practice/README.md)
 
-Published material includes 65 exercises based on recovered titles/topics and 17 theory chapters with original diagrams and newly written solutions/explanations. The historical chat is not a fully recoverable transcript; reconstructions are explicitly labeled.
+Published material includes 70 exercises based on recovered titles/topics and 18 theory chapters with original diagrams and newly written solutions/explanations. The historical chat is not a fully recoverable transcript; reconstructions are explicitly labeled.
 
 | Day | Exercise IDs | Status |
 |---|---|---|
@@ -21,7 +21,8 @@ Published material includes 65 exercises based on recovered titles/topics and 17
 | [013](practice/day-013/README.md) | 061–065 | Reconstructed from recovered topics |
 | [014](practice/day-014/README.md) | 066–070 | Reconstructed from recovered topics |
 | [015](practice/day-015/README.md) | 071–075 | Reconstructed from recovered topics |
+| [016](practice/day-016/README.md) | 076–080 | Reconstructed from recovered titles and core requirements |
 
-**Missing:** exercise IDs 036–045. No title or solution has been fabricated for those records. If the original chat text is supplied, replace the pending entries with verified archival content. Today's Day 015 (071–075) is included.
+**Missing:** exercise IDs 036–045. No title or solution has been fabricated for those records. If the original chat text is supplied, replace the pending entries with verified archival content. Day 015 (071–075) and the December 28 Day 016 (076–080) are included. Day 016's original full source was unavailable; its reference code and some explanation were rewritten.
 
 **Imported** means original response recovered; **Reconstructed** means newly authored from confirmed history; **New** means published alongside its new daily chat set.

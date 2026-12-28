@@ -101,5 +101,12 @@ Original exercises pending.
 - [ ] 074 — Spring-driven floating product
 - [ ] 075 — Interactive elastic sculpture
 
+## Day 016
+- [ ] 076 — Universal model normalization
+- [ ] 077 — Automatic product framing
+- [ ] 078 — Material variant showroom
+- [ ] 079 — Imported model carousel
+- [ ] 080 — Adaptive exhibition gallery
+
 ## Notes
 Record blockers, links to your own solutions, and concepts to revisit.

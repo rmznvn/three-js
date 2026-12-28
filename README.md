@@ -10,6 +10,11 @@ An original practice library for Natalia, organized alongside Three.js Journey. 
 - [Archive status](ARCHIVE.md) — verified imports, labeled reconstructions and pending historical sets.
 - [How to use this repository](CONTRIBUTING.md) — local setup, content conventions and publishing checks.
 
+## Latest practice
+
+- [Day 016 — Imported Models & Spatial Mathematics](practice/day-016/README.md) — December 28, 2026, exercises 076–080.
+- [Chapter 18 — Imported models, normalization and spatial fitting](handbook/18-model-normalization/README.md)
+
 ## Explore the library
 
 - [Topic and difficulty index](TOPICS.md)
