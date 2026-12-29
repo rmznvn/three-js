@@ -22,5 +22,6 @@
 | [16](16-forces-impulses/README.md) | Forces, impulses, torque and rotational dynamics | Advanced | [Day 015](../practice/day-015/README.md) |
 | [17](17-springs-damping/README.md) | Springs, oscillations and damping | Advanced | [Day 015](../practice/day-015/README.md) |
 | [18](18-model-normalization/README.md) | Imported models, normalization and spatial fitting | Advanced | [Day 016](../practice/day-016/README.md) |
+| [19](19-advanced-spatial-picking/README.md) | Advanced spatial picking and geometric constraints | Advanced | [Day 017](../practice/day-017/README.md) |
 
-All eighteen chapter topics have been recovered; chapters are labeled reconstructions where the original wording/visuals were unavailable.
+All nineteen chapter topics have been recovered; chapters are labeled reconstructions where the original wording/visuals were unavailable.

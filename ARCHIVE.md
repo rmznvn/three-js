@@ -2,7 +2,7 @@
 
 [Home](README.md) · [Practice](practice/README.md)
 
-Published material includes 70 exercises based on recovered titles/topics and 18 theory chapters with original diagrams and newly written solutions/explanations. The historical chat is not a fully recoverable transcript; reconstructions are explicitly labeled.
+Published material includes 75 exercises based on recovered titles/topics and 19 theory chapters with original diagrams and newly written solutions/explanations. The historical chat is not a fully recoverable transcript; reconstructions are explicitly labeled.
 
 | Day | Exercise IDs | Status |
 |---|---|---|
@@ -22,7 +22,8 @@ Published material includes 70 exercises based on recovered titles/topics and 18
 | [014](practice/day-014/README.md) | 066–070 | Reconstructed from recovered topics |
 | [015](practice/day-015/README.md) | 071–075 | Reconstructed from recovered topics |
 | [016](practice/day-016/README.md) | 076–080 | Reconstructed from recovered titles and core requirements |
+| [017](practice/day-017/README.md) | 081–085 | Reconstructed from recovered titles, requirements and theory |
 
-**Missing:** exercise IDs 036–045. No title or solution has been fabricated for those records. If the original chat text is supplied, replace the pending entries with verified archival content. Day 015 (071–075) and the December 28 Day 016 (076–080) are included. Day 016's original full source was unavailable; its reference code and some explanation were rewritten.
+**Missing:** exercise IDs 036–045. No title or solution has been fabricated for those records. If the original chat text is supplied, replace the pending entries with verified archival content. Day 015 (071–075) and the December 28 Day 016 (076–080) are included. Day 016's original full source was unavailable; its reference code and some explanation were rewritten. Day 017 (081–085) is included with recovered theory and task requirements and newly written reference solutions.
 
 **Imported** means original response recovered; **Reconstructed** means newly authored from confirmed history; **New** means published alongside its new daily chat set.

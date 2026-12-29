@@ -20,5 +20,6 @@
 | [014](day-014/README.md) | 066–070 | Collision detection | Reconstructed |
 | [015](day-015/README.md) | 071–075 | Advanced Physics — forces, impulses and springs | Reconstructed |
 | [016](day-016/README.md) | 076–080 | Imported models and spatial fitting | Reconstructed |
+| [017](day-017/README.md) | 081–085 | Advanced raycasting and mouse interaction | Reconstructed |
 
-70 reference exercises are published; the original titles for ten IDs remain unavailable. Study progress is not inferred from publication.
+75 reference exercises are published; the original titles for ten IDs remain unavailable. Study progress is not inferred from publication.

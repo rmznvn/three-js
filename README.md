@@ -12,8 +12,8 @@ An original practice library for Natalia, organized alongside Three.js Journey. 
 
 ## Latest practice
 
-- [Day 016 — Imported Models & Spatial Mathematics](practice/day-016/README.md) — December 28, 2026, exercises 076–080.
-- [Chapter 18 — Imported models, normalization and spatial fitting](handbook/18-model-normalization/README.md)
+- [Day 017 — Advanced Raycasting & Mouse Interaction](practice/day-017/README.md) — December 29, 2026, exercises 081–085.
+- [Chapter 19 — Advanced spatial picking and geometric constraints](handbook/19-advanced-spatial-picking/README.md)
 
 ## Explore the library
 

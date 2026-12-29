@@ -108,5 +108,12 @@ Original exercises pending.
 - [ ] 079 — Imported model carousel
 - [ ] 080 — Adaptive exhibition gallery
 
+## Day 017
+- [ ] 081 — Precision drag controller
+- [ ] 082 — Occlusion-aware inspection tool
+- [ ] 083 — Grid-snapping interior planner
+- [ ] 084 — Depth-cycling object selector
+- [ ] 085 — Marquee selection editor
+
 ## Notes
 Record blockers, links to your own solutions, and concepts to revisit.
