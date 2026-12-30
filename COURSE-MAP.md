@@ -28,7 +28,7 @@ Natalia reported completing lessons 1–26 of [Three.js Journey](https://threejs
 | 20 | Physics | [Day 014](practice/day-014/README.md), [Day 015](practice/day-015/README.md) |
 | 21 | Imported models | [Chapter 18](handbook/18-model-normalization/README.md), [Day 016](practice/day-016/README.md) |
 | 22 | Raycaster and Mouse Events | [Day 013](practice/day-013/README.md), [Chapter 19](handbook/19-advanced-spatial-picking/README.md), [Day 017](practice/day-017/README.md) |
-| 23 | Custom models with Blender | Pending archive / future practice |
+| 23 | Custom models with Blender | [Chapter 20](handbook/20-mesh-topology/README.md), [Day 018](practice/day-018/README.md) |
 | 24 | Environment map | Pending archive / future practice |
 | 25 | Realistic render | Pending archive / future practice |
 | 26 | Code structuring for bigger projects | Pending archive / future practice |

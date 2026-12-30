@@ -115,5 +115,12 @@ Original exercises pending.
 - [ ] 084 — Depth-cycling object selector
 - [ ] 085 — Marquee selection editor
 
+## Day 018
+- [ ] 086 — Custom beveled product pedestal
+- [ ] 087 — Modular architectural screen
+- [ ] 088 — Animated mechanical assembly
+- [ ] 089 — Radial pavilion configurator
+- [ ] 090 — Optimized modular city facade
+
 ## Notes
 Record blockers, links to your own solutions, and concepts to revisit.

@@ -21,5 +21,6 @@
 | [015](day-015/README.md) | 071–075 | Advanced Physics — forces, impulses and springs | Reconstructed |
 | [016](day-016/README.md) | 076–080 | Imported models and spatial fitting | Reconstructed |
 | [017](day-017/README.md) | 081–085 | Advanced raycasting and mouse interaction | Reconstructed |
+| [018](day-018/README.md) | 086–090 | Custom models with Blender and geometric transformations | Reconstructed |
 
-75 reference exercises are published; the original titles for ten IDs remain unavailable. Study progress is not inferred from publication.
+80 reference exercises are published; the original titles for ten IDs remain unavailable. Study progress is not inferred from publication.

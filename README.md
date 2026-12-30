@@ -12,8 +12,8 @@ An original practice library for Natalia, organized alongside Three.js Journey. 
 
 ## Latest practice
 
-- [Day 017 — Advanced Raycasting & Mouse Interaction](practice/day-017/README.md) — December 29, 2026, exercises 081–085.
-- [Chapter 19 — Advanced spatial picking and geometric constraints](handbook/19-advanced-spatial-picking/README.md)
+- [Day 018 — Custom Models with Blender & Three.js](practice/day-018/README.md) — December 30, 2026, exercises 086–090.
+- [Chapter 20 — Mesh topology, local origins and geometric transformations](handbook/20-mesh-topology/README.md)
 
 ## Explore the library
 
