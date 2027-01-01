@@ -25,3 +25,4 @@
 | [19 Advanced spatial picking](19-advanced-spatial-picking/README.md) | $t=N\cdot(Q-O)/(N\cdot D),\quad x_s=s\operatorname{round}(x/s)$ | O=(2,5,3), D=(.6,-.8,0), horizontal plane at Y=0 → t=6.25, P=(5.75,0,3). x=2.7, step .5 → 2.5. |
 | [20 Mesh topology and local origins](20-mesh-topology/README.md) | $T=n-2,\quad \hat n=(u\times v)/\|u\times v\|,\quad P'=C+R(P-C),\quad d=2r\sin(\pi/N)$ | Hexagon → 4 triangles; r=2,N=6 → chord 2. Centered slats: $x_i=(i-(N-1)/2)(w+g)$. |
 | [21 Environment maps and reflection vectors](21-environment-maps/README.md) | $R=I-2(I\cdot N)N,\quad \alpha=1-e^{-\lambda\Delta t},\quad C=6f$ | I=(.6,−.8,0), N=(0,1,0) → R=(.6,.8,0). 15 Hz capture → 90 theoretical face renders/s. |
+| [23 Project architecture, time and resource ownership](23-project-architecture/README.md) | $\theta+=\omega\Delta t,\quad \alpha=a/h,\quad n=A-R$ | At 2 rad/s and 1/60 s, Δθ=0.0333 rad. With h=1/60 and remainder .00833, α≈.5. Release last lease at n=0. |

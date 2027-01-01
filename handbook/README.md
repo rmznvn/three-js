@@ -25,5 +25,7 @@
 | [19](19-advanced-spatial-picking/README.md) | Advanced spatial picking and geometric constraints | Advanced | [Day 017](../practice/day-017/README.md) |
 | [20](20-mesh-topology/README.md) | Mesh topology, local origins and geometric transformations | Advanced | [Day 018](../practice/day-018/README.md) |
 | [21](21-environment-maps/README.md) | Environment maps, reflection vectors and image-based lighting | Advanced | [Day 019](../practice/day-019/README.md) |
+| 22 | Realistic rendering — pending archive | Advanced | Day 020 (pending) |
+| [23](23-project-architecture/README.md) | Project architecture, time, events and resource ownership | Advanced | [Day 021](../practice/day-021/README.md) |
 
-All twenty-one chapter topics have been recovered; chapters are labeled reconstructions where the original wording/visuals were unavailable.
+Twenty-two chapters are published (01–21 and 23); Chapter 22 is pending. Historical chapters are labeled reconstructions where original wording or visuals were unavailable.

@@ -2,7 +2,7 @@
 
 [Home](README.md) · [Practice](practice/README.md)
 
-Published material includes 85 exercises based on recovered titles/topics and 21 theory chapters with original diagrams and newly written solutions/explanations. The historical chat is not a fully recoverable transcript; reconstructions are explicitly labeled.
+Published material includes 90 exercises (85 reconstructed and five newly authored for Day 021) and 22 theory chapters (01–21 and 23). The historical chat is not a fully recoverable transcript; reconstructions are explicitly labeled.
 
 | Day | Exercise IDs | Status |
 |---|---|---|
@@ -25,8 +25,12 @@ Published material includes 85 exercises based on recovered titles/topics and 21
 | [017](practice/day-017/README.md) | 081–085 | Reconstructed from recovered titles, requirements and theory |
 | [018](practice/day-018/README.md) | 086–090 | Recovered theory and task requirements; newly authored references |
 | [019](practice/day-019/README.md) | 091–095 | Recovered theory and task requirements; newly authored references |
+| 020 | 096–100 | Pending original archive; reconstructed draft shared separately |
+| [021](practice/day-021/README.md) | 101–105 | New original session, January 1 |
 
-**Missing:** exercise IDs 036–045. No title or solution has been fabricated for those records. If the original chat text is supplied, replace the pending entries with verified archival content. Day 015 (071–075) and the December 28 Day 016 (076–080) are included. Day 016's original full source was unavailable; its reference code and some explanation were rewritten. Day 017 (081–085) is included with recovered theory and task requirements and newly written reference solutions.
+**Day 020 / Chapter 22** is not yet archived; original task descriptions remain unverified. No renumbering.
+
+**Historical backfill:** exercise IDs 036–045. No title or solution has been fabricated for those records. If the original chat text is supplied, replace the pending entries with verified archival content. Day 015 (071–075) and the December 28 Day 016 (076–080) are included. Day 016's original full source was unavailable; its reference code and some explanation were rewritten. Day 017 (081–085) is included with recovered theory and task requirements and newly written reference solutions.
 
 Day 018 (086–090) includes recovered theory and briefs, with newly written runnable examples and diagrams.
 

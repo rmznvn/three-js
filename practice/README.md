@@ -23,5 +23,7 @@
 | [017](day-017/README.md) | 081–085 | Advanced raycasting and mouse interaction | Reconstructed |
 | [018](day-018/README.md) | 086–090 | Custom models with Blender and geometric transformations | Reconstructed |
 | [019](day-019/README.md) | 091–095 | Environment mapping and reflection mathematics | Reconstructed |
+| 020 | 096–100 | Realistic rendering and lighting mathematics | Pending archive |
+| [021](day-021/README.md) | 101–105 | Modular Three.js architecture and lifecycle | New |
 
-85 reference exercises are published; the original titles for ten IDs remain unavailable. Study progress is not inferred from publication.
+90 reference exercises are published; IDs 036–045 and 096–100 remain pending archival recovery. Study progress is not inferred from publication.

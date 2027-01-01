@@ -6,14 +6,15 @@ An original practice library for Natalia, organized alongside Three.js Journey. 
 
 - [Theory & Mathematics Handbook](handbook/README.md) — chapters, formulas, examples and diagrams.
 - [Daily practice catalog](practice/README.md) — daily sets and exercise IDs.
-- [Course alignment](COURSE-MAP.md) — lessons 1–26 and linked practice.
+- [Course alignment](COURSE-MAP.md) — course lessons and linked practice.
 - [Archive status](ARCHIVE.md) — verified imports, labeled reconstructions and pending historical sets.
 - [How to use this repository](CONTRIBUTING.md) — local setup, content conventions and publishing checks.
 
 ## Latest practice
 
-- [Day 019 — Environment Mapping & Reflection Mathematics](practice/day-019/README.md) — December 31, 2026, exercises 091–095.
-- [Chapter 21 — Environment maps, reflection vectors and image-based lighting](handbook/21-environment-maps/README.md)
+- [Day 021 — Modular Three.js architecture and lifecycle](practice/day-021/README.md) — January 1, 2027 (extra session), exercises 101–105.
+- [Chapter 23 — Project architecture, time, events and resource ownership](handbook/23-project-architecture/README.md)
+- Day 020 / Chapter 22 (Realistic render) is pending archive; [Day 019](practice/day-019/README.md) remains published.
 
 ## Explore the library
 

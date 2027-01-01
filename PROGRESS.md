@@ -129,5 +129,15 @@ Original exercises pending.
 - [ ] 094 — Environment transition configurator
 - [ ] 095 — Adaptive dynamic reflection system
 
+## Day 020
+Publication pending (096–100).
+
+## Day 021
+- [ ] 101 — Modular orbit installation
+- [ ] 102 — Fixed-step animation clock
+- [ ] 103 — Event-driven selection system
+- [ ] 104 — Shared GPU resource pool
+- [ ] 105 — Race-safe asynchronous product showroom
+
 ## Notes
 Record blockers, links to your own solutions, and concepts to revisit.

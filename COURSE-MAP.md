@@ -30,7 +30,8 @@ Natalia reported completing lessons 1–26 of [Three.js Journey](https://threejs
 | 22 | Raycaster and Mouse Events | [Day 013](practice/day-013/README.md), [Chapter 19](handbook/19-advanced-spatial-picking/README.md), [Day 017](practice/day-017/README.md) |
 | 23 | Custom models with Blender | [Chapter 20](handbook/20-mesh-topology/README.md), [Day 018](practice/day-018/README.md) |
 | 24 | Environment map | [Chapter 21](handbook/21-environment-maps/README.md), [Day 019](practice/day-019/README.md) |
-| 25 | Realistic render | Pending archive / future practice |
-| 26 | Code structuring for bigger projects | Pending archive / future practice |
+| 25 | Realistic render | Day 020 / Chapter 22 pending archive |
+| 26 | Code structuring for bigger projects | [Chapter 23](handbook/23-project-architecture/README.md), [Day 021](practice/day-021/README.md) |
+| 27 | Shaders | Planned next (January 2) |
 
-The holiday intensive focuses on lessons 20–26. New links will be added as relevant content is published.
+The holiday intensive proceeds to Chapter 04 (Shaders) on January 2 after the extra January 1 architecture session. Earlier skills will be applied naturally rather than repeated as stand-alone days.
