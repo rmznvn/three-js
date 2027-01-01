@@ -24,5 +24,6 @@
 | [18](18-model-normalization/README.md) | Imported models, normalization and spatial fitting | Advanced | [Day 016](../practice/day-016/README.md) |
 | [19](19-advanced-spatial-picking/README.md) | Advanced spatial picking and geometric constraints | Advanced | [Day 017](../practice/day-017/README.md) |
 | [20](20-mesh-topology/README.md) | Mesh topology, local origins and geometric transformations | Advanced | [Day 018](../practice/day-018/README.md) |
+| [21](21-environment-maps/README.md) | Environment maps, reflection vectors and image-based lighting | Advanced | [Day 019](../practice/day-019/README.md) |
 
-All twenty chapter topics have been recovered; chapters are labeled reconstructions where the original wording/visuals were unavailable.
+All twenty-one chapter topics have been recovered; chapters are labeled reconstructions where the original wording/visuals were unavailable.

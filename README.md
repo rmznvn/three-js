@@ -12,8 +12,8 @@ An original practice library for Natalia, organized alongside Three.js Journey. 
 
 ## Latest practice
 
-- [Day 018 — Custom Models with Blender & Three.js](practice/day-018/README.md) — December 30, 2026, exercises 086–090.
-- [Chapter 20 — Mesh topology, local origins and geometric transformations](handbook/20-mesh-topology/README.md)
+- [Day 019 — Environment Mapping & Reflection Mathematics](practice/day-019/README.md) — December 31, 2026, exercises 091–095.
+- [Chapter 21 — Environment maps, reflection vectors and image-based lighting](handbook/21-environment-maps/README.md)
 
 ## Explore the library
 

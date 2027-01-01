@@ -122,5 +122,12 @@ Original exercises pending.
 - [ ] 089 — Radial pavilion configurator
 - [ ] 090 — Optimized modular city facade
 
+## Day 019
+- [ ] 091 — Reflection direction inspector
+- [ ] 092 — PBR material calibration gallery
+- [ ] 093 — Interactive studio environment rig
+- [ ] 094 — Environment transition configurator
+- [ ] 095 — Adaptive dynamic reflection system
+
 ## Notes
 Record blockers, links to your own solutions, and concepts to revisit.
