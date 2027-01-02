@@ -27,5 +27,6 @@
 | [21](21-environment-maps/README.md) | Environment maps, reflection vectors and image-based lighting | Advanced | [Day 019](../practice/day-019/README.md) |
 | 22 | Realistic rendering — pending archive | Advanced | Day 020 (pending) |
 | [23](23-project-architecture/README.md) | Project architecture, time, events and resource ownership | Advanced | [Day 021](../practice/day-021/README.md) |
+| [24](24-gpu-glsl-fundamentals/README.md) | GPU programming and GLSL fundamentals | Beginner → Intermediate | [Day 022](../practice/day-022/README.md) |
 
-Twenty-two chapters are published (01–21 and 23); Chapter 22 is pending. Historical chapters are labeled reconstructions where original wording or visuals were unavailable.
+Twenty-three chapters are published (01–21 and 23–24); Chapter 22 is pending. Historical chapters are labeled reconstructions where original wording or visuals were unavailable.

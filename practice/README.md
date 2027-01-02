@@ -25,5 +25,6 @@
 | [019](day-019/README.md) | 091–095 | Environment mapping and reflection mathematics | Reconstructed |
 | 020 | 096–100 | Realistic rendering and lighting mathematics | Pending archive |
 | [021](day-021/README.md) | 101–105 | Modular Three.js architecture and lifecycle | New |
+| [022](day-022/README.md) | 106–110 | GPU programming and GLSL fundamentals | Recovered briefs; new references |
 
-90 reference exercises are published; IDs 036–045 and 096–100 remain pending archival recovery. Study progress is not inferred from publication.
+95 reference exercises are published; IDs 036–045 and 096–100 remain pending archival recovery. Study progress is not inferred from publication.

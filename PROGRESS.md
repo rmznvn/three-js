@@ -139,5 +139,12 @@ Publication pending (096–100).
 - [ ] 104 — Shared GPU resource pool
 - [ ] 105 — Race-safe asynchronous product showroom
 
+## Day 022
+- [ ] 106 — RGB vector laboratory
+- [ ] 107 — Your first custom material
+- [ ] 108 — GPU-powered geometry scaling
+- [ ] 109 — Animated chromatic oscillator
+- [ ] 110 — Procedural breathing sculpture
+
 ## Notes
 Record blockers, links to your own solutions, and concepts to revisit.

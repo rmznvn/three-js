@@ -32,6 +32,6 @@ Natalia reported completing lessons 1–26 of [Three.js Journey](https://threejs
 | 24 | Environment map | [Chapter 21](handbook/21-environment-maps/README.md), [Day 019](practice/day-019/README.md) |
 | 25 | Realistic render | Day 020 / Chapter 22 pending archive |
 | 26 | Code structuring for bigger projects | [Chapter 23](handbook/23-project-architecture/README.md), [Day 021](practice/day-021/README.md) |
-| 27 | Shaders | Planned next (January 2) |
+| 27 | Shaders | [Chapter 24](handbook/24-gpu-glsl-fundamentals/README.md), [Day 022](practice/day-022/README.md) |
 
-The holiday intensive proceeds to Chapter 04 (Shaders) on January 2 after the extra January 1 architecture session. Earlier skills will be applied naturally rather than repeated as stand-alone days.
+The holiday intensive began Chapter 04 (Shaders) on January 2 after the extra January 1 architecture session. Earlier skills will be applied naturally rather than repeated as stand-alone days.

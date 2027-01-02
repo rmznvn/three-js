@@ -12,6 +12,9 @@ An original practice library for Natalia, organized alongside Three.js Journey. 
 
 ## Latest practice
 
+- [Day 022 — Your first shaders: From CPU to GPU](practice/day-022/README.md) — January 2, 2027, exercises 106–110.
+- [Chapter 24 — GPU programming and GLSL fundamentals](handbook/24-gpu-glsl-fundamentals/README.md)
+
 - [Day 021 — Modular Three.js architecture and lifecycle](practice/day-021/README.md) — January 1, 2027 (extra session), exercises 101–105.
 - [Chapter 23 — Project architecture, time, events and resource ownership](handbook/23-project-architecture/README.md)
 - Day 020 / Chapter 22 (Realistic render) is pending archive; [Day 019](practice/day-019/README.md) remains published.

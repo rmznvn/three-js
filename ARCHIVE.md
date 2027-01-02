@@ -2,7 +2,7 @@
 
 [Home](README.md) · [Practice](practice/README.md)
 
-Published material includes 90 exercises (85 reconstructed and five newly authored for Day 021) and 22 theory chapters (01–21 and 23). The historical chat is not a fully recoverable transcript; reconstructions are explicitly labeled.
+Published material includes 95 exercises (90 recovered/reconstructed references and five newly authored for Day 021) and 23 theory chapters (01–21 and 23–24). The historical chat is not a fully recoverable transcript; reconstructions are explicitly labeled.
 
 | Day | Exercise IDs | Status |
 |---|---|---|
@@ -27,6 +27,7 @@ Published material includes 90 exercises (85 reconstructed and five newly author
 | [019](practice/day-019/README.md) | 091–095 | Recovered theory and task requirements; newly authored references |
 | 020 | 096–100 | Pending original archive; reconstructed draft shared separately |
 | [021](practice/day-021/README.md) | 101–105 | New original session, January 1 |
+| [022](practice/day-022/README.md) | 106–110 | Recovered theory and task requirements; newly authored references |
 
 **Day 020 / Chapter 22** is not yet archived; original task descriptions remain unverified. No renumbering.
 
@@ -35,5 +36,7 @@ Published material includes 90 exercises (85 reconstructed and five newly author
 Day 018 (086–090) includes recovered theory and briefs, with newly written runnable examples and diagrams.
 
 Day 019 (091–095) includes recovered theory and briefs, with newly written runnable examples and diagrams.
+
+Day 022 (106–110) preserves the January 2 shader lesson theory and briefs with newly authored runnable reference solutions and diagrams.
 
 **Imported** means original response recovered; **Reconstructed** means newly authored from confirmed history; **New** means published alongside its new daily chat set.
